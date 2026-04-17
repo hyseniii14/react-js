@@ -1,17 +1,17 @@
 import react from "react";
+import "./Header.css";
+import { Link } from "react-router-dom";
 
 function Header() {
     return (
-        <>
-            <header>
-                <ul>
-                    <li>Home</li>
-                    <li>About</li>
-                    <li>Contact</li>
-                </ul>
-            </header>
-           
-        </>
+        <nav>
+            <Link to="/">Home</Link>
+            <Link to="/about">About</Link>
+            <Link to="/contact">Contact</Link>
+            <Link to="/products">Prodocts</Link>
+
+
+        </nav>
     )
 }
 export default Header;
